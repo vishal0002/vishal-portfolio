@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="color-scheme" content="dark" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>76V Custom E-Bike Build — Vishal Bagade</title>
@@ -14,14 +16,19 @@
   <meta property="og:description" content="Physical powertrain integration, custom battery building, and low-voltage control design." />
   <meta property="og:url" content="https://vishal.evovhil.com/electric-bike-76v/" />
   <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://vishal.evovhil.com/electric-bike-76v/assets/rolling-chassis.jpeg" />
+  <meta property="og:site_name" content="Vishal Bagade" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="76V Custom E-Bike Build — Vishal Bagade" />
   <meta name="twitter:description" content="Physical powertrain integration, custom battery building, and low-voltage control design." />
+  <meta name="twitter:image" content="https://vishal.evovhil.com/electric-bike-76v/assets/rolling-chassis.jpeg" />
 
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="canonical" href="https://vishal.evovhil.com/electric-bike-76v/" />
 
+  <link rel="preload" href="/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/source-serif-4-300.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../style.css" />
   <link rel="stylesheet" href="../portfolio.css" />
 
@@ -38,7 +45,7 @@
     }
   </script>
 <!-- GoatCounter (keep last) -->
-  <script data-goatcounter="https://evo-vhil.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://evo-vhil.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <style>
     /* ── PAGE-LOCAL STYLES ── */
     .video-wrap {
@@ -212,8 +219,10 @@
       .callout-pivot { padding: 1.25rem; }
     }
   </style>
+  <script src="/evo.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="scanline"></div>
 
 <nav>
@@ -259,7 +268,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
   <section class="section">
     <div class="container reading-col">
@@ -276,7 +285,7 @@
       </p>
 
       <figure class="img-callout" aria-label="Frame test fit — Phase 1">
-       <img src="assets/frame-test-fit.jpeg" alt="Bare bike frame..." loading="lazy" />
+       <img src="assets/frame-test-fit.jpeg" alt="Bare bike frame..." loading="lazy" width="2000" height="1506" decoding="async" />
         <figcaption>
           <strong>Phase 1 —</strong> Dry-fitting the battery enclosure. Checking clearance against the frame rails and confirming cable routing paths before any cells were installed.
         </figcaption>
@@ -341,11 +350,11 @@
 
       <div class="gallery mt-4" role="list" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
         <figure class="gallery-item" role="listitem">
-          <img src="assets/pack-assembly-1.jpeg" alt="33140 cylindrical LiFePO4 cells..." loading="lazy" />
+          <img src="assets/pack-assembly-1.jpeg" alt="33140 cylindrical LiFePO4 cells..." loading="lazy" width="1200" height="1600" decoding="async" />
           <figcaption>Cell layout — verifying the physical arrangement of the 24S5P topology.</figcaption>
         </figure>
         <figure class="gallery-item" role="listitem">
-          <img src="assets/pack-assembly-2.jpeg" alt="High-current busbar connections..." loading="lazy" />
+          <img src="assets/pack-assembly-2.jpeg" alt="High-current busbar connections..." loading="lazy" width="1283" height="1144" decoding="async" />
           <figcaption>Routing the high-current series busbar connections.</figcaption>
         </figure>
       </div>
@@ -363,7 +372,7 @@
       </p>
 
       <figure class="img-callout img-callout--center" aria-label="JK BMS telemetry readout">
-        <img src="assets/jk-bms-stats.jpeg" alt="JK BMS application..." loading="lazy" />
+        <img src="assets/jk-bms-stats.jpeg" alt="JK BMS application..." loading="lazy" width="540" height="1206" decoding="async" />
         <figcaption>Live telemetry from the JK BMS. A consistently small voltage spread across all 24 groups confirms the active balancing is functioning perfectly.</figcaption>
       </figure>
     </div>
@@ -411,11 +420,11 @@
 
       <div class="gallery mt-4" role="list">
         <figure class="gallery-item" role="listitem">
-          <img src="assets/rolling-chassis.jpeg" alt="Electric bike rolling chassis..." loading="lazy" />
+          <img src="assets/rolling-chassis.jpeg" alt="Electric bike rolling chassis..." loading="lazy" width="2000" height="1500" decoding="async" />
           <figcaption><strong>Phase 2 —</strong> Rolling chassis. Motor laced into the rear wheel.</figcaption>
         </figure>
         <figure class="gallery-item" role="listitem">
-          <img src="assets/raw-prototype.jpeg" alt="Fully assembled 76V electric bike..." loading="lazy" />
+          <img src="assets/raw-prototype.jpeg" alt="Fully assembled 76V electric bike..." loading="lazy" width="2000" height="1500" decoding="async" />
           <figcaption><strong>Phase 3 —</strong> 100% functional. 24S5P pack, BMS, and VESC operational.</figcaption>
         </figure>
       </div>
@@ -465,6 +474,14 @@
       <a href="https://x.com/VishalBagade121" target="_blank" rel="noopener noreferrer" onclick="trackEvent('outbound_social', { platform: 'x', location: 'footer' })">X</a>
       <a href="mailto:vishalbagade@gmail.com" onclick="trackEvent('contact_click', { method: 'email_footer' })">Email</a>
     </nav>
+  </div>
+  <div class="evo-family" role="navigation" aria-label="EVO sites">
+    <span class="evo-family-label">EVO family</span>
+    <a href="https://evovhil.com/">EVO vHIL</a>
+    <a href="https://bms.evovhil.com/">BMS</a>
+    <a href="https://nxfs.evovhil.com/">NXFS</a>
+    <a href="https://vishal.evovhil.com/" aria-current="page">Vishal Bagade</a>
+    <span class="evo-family-copy">&copy; 2026 Vishal Bagade</span>
   </div>
 </footer>
 
