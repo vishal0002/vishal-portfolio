@@ -1,4 +1,50 @@
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+/* Fonts are self-hosted in /fonts (SIL Open Font License). The second URL is a
+   fallback to Google's copy, so text never loses its font if a file is missing. */
+@font-face {
+  font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 300; font-display: swap;
+  src: url('fonts/ibm-plex-mono-300.woff2') format('woff2'), url('https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3oQIwlBFgg.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/ibm-plex-mono-400.woff2') format('woff2'), url('https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap;
+  src: url('fonts/ibm-plex-mono-500.woff2') format('woff2'), url('https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rajdhani'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/rajdhani-400.woff2') format('woff2'), url('https://fonts.gstatic.com/s/rajdhani/v17/LDIxapCSOBg7S-QT7p4HM-Y.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rajdhani'; font-style: normal; font-weight: 500; font-display: swap;
+  src: url('fonts/rajdhani-500.woff2') format('woff2'), url('https://fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pb0EPOreec.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rajdhani'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('fonts/rajdhani-600.woff2') format('woff2'), url('https://fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pbYF_Oreec.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rajdhani'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('fonts/rajdhani-700.woff2') format('woff2'), url('https://fonts.gstatic.com/s/rajdhani/v17/LDI2apCSOBg7S-QT7pa8FvOreec.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4'; font-style: italic; font-weight: 300; font-display: swap;
+  src: url('fonts/source-serif-4-italic-300.woff2') format('woff2'), url('https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pGF9tDMQC.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4'; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url('fonts/source-serif-4-300.woff2') format('woff2'), url('https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 /* ── ROOT VARIABLES ─────────────────────────────────────────── */
 :root {
@@ -14,7 +60,7 @@
   --red:       #ef4444;
   --green:     #22c55e;
   --text:      #c8d6e5;
-  --text-dim:  #607080;
+  --text-dim:  #8393a6;
   --text-hi:   #eef4fb;
   --mono:      'IBM Plex Mono', monospace;
   --head:      'Rajdhani', sans-serif;
@@ -22,6 +68,7 @@
   --glow:      0 0 18px rgba(0,212,255,0.35), 0 0 60px rgba(0,212,255,0.10);
   --glow-amb:  0 0 18px rgba(245,158,11,0.4), 0 0 60px rgba(245,158,11,0.12);
   --radius:    6px;
+  color-scheme: dark;
 }
 
 /* ── RESET & BASE ───────────────────────────────────────────── */
@@ -481,7 +528,7 @@ footer {
 
 @media (max-width: 820px) {
   .two-col { grid-template-columns: 1fr; }
-  .hero { min-height: auto; }
+  .hero { min-height: auto; flex-direction: column; align-items: stretch; }
 
   .nav-hamburger { display: flex; }
 
@@ -577,3 +624,83 @@ footer {
   margin-bottom: 1rem;
 }
 .page-tag::before { content: ''; width: 30px; height: 1px; background: var(--cyan); }
+
+
+/* ══ EVO SHARED UPGRADE (Dec 2026) ═══════════════════════════════ */
+
+/* Accessibility + polish */
+::selection { background: var(--cyan); color: #050810; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 2px; }
+img { max-width: 100%; height: auto; }
+p a:not(.btn), li a:not(.btn), td a:not(.btn) {
+  text-decoration: underline; text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em; text-decoration-color: var(--border-hi);
+}
+p a:not(.btn):hover, li a:not(.btn):hover, td a:not(.btn):hover { text-decoration-color: currentColor; }
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 1000;
+  background: var(--cyan); color: #050810; padding: 0.5rem 1rem;
+  font-family: var(--mono); font-size: 0.8rem; font-weight: 500;
+  border-radius: var(--radius);
+}
+.skip-link:focus { top: 1rem; color: #050810; }
+
+/* Reading progress bar (evo.js) */
+.evo-progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 100%;
+  transform-origin: 0 50%; transform: scaleX(0);
+  background: linear-gradient(90deg, var(--cyan), var(--amber));
+  box-shadow: var(--glow); z-index: 300; pointer-events: none;
+}
+
+/* Scroll reveal added by evo.js (content stays visible without JS) */
+.evo-rv { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(.2,.7,.2,1), border-color 0.25s, box-shadow 0.25s; }
+.evo-rv.evo-in { opacity: 1; transform: none; }
+
+/* Back to top (evo.js) */
+.evo-top {
+  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 150;
+  width: 42px; height: 42px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--bg-glass); color: var(--cyan);
+  border: 1px solid var(--border-hi); backdrop-filter: blur(8px);
+  font-family: var(--mono); font-size: 1rem; cursor: pointer;
+  opacity: 0; transform: translateY(10px); pointer-events: none;
+  transition: opacity 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+.evo-top.show { opacity: 1; transform: none; pointer-events: auto; }
+.evo-top:hover { box-shadow: var(--glow); }
+
+/* EVO family strip: same links in every site's footer */
+.evo-family {
+  max-width: 1160px; margin: 2rem auto 0; padding: 1.25rem 2rem 0;
+  border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem;
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.evo-family-label { color: var(--amber); }
+.evo-family-label::before { content: '// '; color: var(--text-dim); }
+.evo-family a { color: var(--text-dim); }
+.evo-family a:hover, .evo-family a[aria-current] { color: var(--cyan); }
+.evo-family-copy { margin-left: auto; color: var(--text-dim); text-transform: none; letter-spacing: 0.02em; }
+
+@media (max-width: 820px) {
+  .evo-family { padding: 1.25rem 1.25rem 0; }
+  .evo-family-copy { margin-left: 0; width: 100%; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scanline, .cursor::after { animation: none; }
+  .scanline { display: none; }
+  .pulse { animation: none; }
+  .reveal, .evo-rv { opacity: 1; transform: none; transition: none; }
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+
+@media print {
+  nav, .scanline, .evo-progress, .evo-top, .nav-hamburger { display: none !important; }
+  body { background: #fff; color: #111; }
+  body::before, body::after { display: none; }
+}
