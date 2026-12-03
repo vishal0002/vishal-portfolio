@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="color-scheme" content="dark" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>EVO AFM-01-Alpha: Axial Flux Motor Prototype — Vishal Bagade</title>
@@ -14,14 +16,19 @@
   <meta property="og:description" content="Physical validation of magnetic circuits and phase control for axial flux motors." />
   <meta property="og:url" content="https://vishal.evovhil.com/evo-afm-01-alpha/" />
   <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://vishal.evovhil.com/evo-afm-01-alpha/assets/full-assembly-1.jpeg" />
+  <meta property="og:site_name" content="Vishal Bagade" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="EVO AFM-01-Alpha: Axial Flux Motor Build" />
   <meta name="twitter:description" content="Validating custom motor topologies and electromagnetism principles." />
+  <meta name="twitter:image" content="https://vishal.evovhil.com/evo-afm-01-alpha/assets/full-assembly-1.jpeg" />
 
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="canonical" href="https://vishal.evovhil.com/evo-afm-01-alpha/" />
 
+  <link rel="preload" href="/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/source-serif-4-300.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../style.css" />
   <link rel="stylesheet" href="../portfolio.css" />
 
@@ -37,7 +44,7 @@
       gtag('event', name, params);
     }
   </script>
-  <script data-goatcounter="https://evo-vhil.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://evo-vhil.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   
   <style>
     /* ── PAGE-LOCAL STYLES ── */
@@ -172,8 +179,10 @@
       .callout-pivot { padding: 1.25rem; }
     }
   </style>
+  <script src="/evo.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="scanline"></div>
 
 <nav>
@@ -219,7 +228,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
   <section class="section">
     <div class="container reading-col">
@@ -236,7 +245,7 @@
       </p>
 
       <figure class="img-callout" aria-label="Exploded cross-section of the motor">
-        <img src="assets/exploded-view.jpeg" alt="Exploded view showing the cross section of the motor..." loading="lazy" />
+        <img src="assets/exploded-view.jpeg" alt="Exploded view showing the cross section of the motor..." loading="lazy" width="1500" height="2000" decoding="async" />
         <figcaption>
           <strong>The Architecture —</strong> An exploded cross-section view of the core assembly. This highlights how the central stationary stator interacts with the two spinning rotor halves.
         </figcaption>
@@ -256,11 +265,11 @@
 
       <div class="gallery mt-4" role="list" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
         <figure class="gallery-item" role="listitem">
-          <img src="assets/rotor-magnets.jpeg" alt="Inner view of the rotor half showing 20 N42 magnets..." loading="lazy" />
+          <img src="assets/rotor-magnets.jpeg" alt="Inner view of the rotor half showing 20 N42 magnets..." loading="lazy" width="1500" height="2000" decoding="async" />
           <figcaption><strong>Inner Face:</strong> The active side of a single rotor half, packed with 20 neodymium magnets facing the stator.</figcaption>
         </figure>
         <figure class="gallery-item" role="listitem">
-          <img src="assets/rotor-outer.jpeg" alt="Outer view of the 3D printed rotor half..." loading="lazy" />
+          <img src="assets/rotor-outer.jpeg" alt="Outer view of the 3D printed rotor half..." loading="lazy" width="1500" height="2000" decoding="async" />
           <figcaption><strong>Outer Face:</strong> The structural 3D-printed exterior of the rotor half before assembly.</figcaption>
         </figure>
       </div>
@@ -279,11 +288,11 @@
 
       <div class="gallery mt-4" role="list" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
         <figure class="gallery-item" role="listitem">
-          <img src="assets/full-assembly-1.jpeg" alt="General construction view of the full motor..." loading="lazy" />
+          <img src="assets/full-assembly-1.jpeg" alt="General construction view of the full motor..." loading="lazy" width="1500" height="2000" decoding="async" />
           <figcaption>General construction view of the fully assembled motor.</figcaption>
         </figure>
         <figure class="gallery-item" role="listitem">
-          <img src="assets/full-assembly-2.jpeg" alt="Alternate view of the completed prototype assembly..." loading="lazy" />
+          <img src="assets/full-assembly-2.jpeg" alt="Alternate view of the completed prototype assembly..." loading="lazy" width="1500" height="2000" decoding="async" />
           <figcaption>The three phase wires exiting the central shaft, ready for controller integration.</figcaption>
         </figure>
       </div>
@@ -349,6 +358,14 @@
       <a href="https://x.com/VishalBagade121" target="_blank" rel="noopener noreferrer" onclick="trackEvent('outbound_social', { platform: 'x', location: 'footer' })">X</a>
       <a href="mailto:vishalbagade@gmail.com" onclick="trackEvent('contact_click', { method: 'email_footer' })">Email</a>
     </nav>
+  </div>
+  <div class="evo-family" role="navigation" aria-label="EVO sites">
+    <span class="evo-family-label">EVO family</span>
+    <a href="https://evovhil.com/">EVO vHIL</a>
+    <a href="https://bms.evovhil.com/">BMS</a>
+    <a href="https://nxfs.evovhil.com/">NXFS</a>
+    <a href="https://vishal.evovhil.com/" aria-current="page">Vishal Bagade</a>
+    <span class="evo-family-copy">&copy; 2026 Vishal Bagade</span>
   </div>
 </footer>
 

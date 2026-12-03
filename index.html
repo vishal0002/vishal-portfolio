@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="color-scheme" content="dark" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Vishal Bagade — Pilot & Systems Engineer</title>
   <meta name="author" content="Vishal Bagade" />
@@ -14,14 +16,19 @@
   <meta property="og:description" content="Pilot and systems engineer building high-voltage EV powertrain hardware, firmware, and virtual validation frameworks." />
   <meta property="og:url" content="https://vishal.evovhil.com/" />
   <meta property="og:type" content="profile" />
+  <meta property="og:image" content="https://vishal.evovhil.com/og-vishal.png" />
+  <meta property="og:site_name" content="Vishal Bagade" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Vishal Bagade — Pilot & Systems Engineer" />
   <meta name="twitter:description" content="Pilot and systems engineer building high-voltage EV powertrain hardware, firmware, and virtual validation frameworks." />
+  <meta name="twitter:image" content="https://vishal.evovhil.com/og-vishal.png" />
 
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="canonical" href="https://vishal.evovhil.com/" />
+  <link rel="preload" href="/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/source-serif-4-300.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./portfolio.css" />
 
@@ -39,7 +46,7 @@
     }
   </script>
   <!-- GoatCounter -->
-  <script data-goatcounter="https://evo-vhil.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://evo-vhil.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
   <style>
     /* ── PROFILE BLOCK ────────────────────────────────────────────
@@ -130,8 +137,10 @@
       }
     }
   </style>
+  <script src="/evo.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="scanline"></div>
 
 <!-- ── NAV ── -->
@@ -149,6 +158,8 @@
     </div>
   </div>
 </nav>
+
+<main id="main">
 
 <!-- ── HERO ── -->
 <section class="hero">
@@ -394,6 +405,8 @@
 </section>
 
 <!-- ── FOOTER ── -->
+</main>
+
 <footer>
   <div class="footer-inner">
     <div>
@@ -411,6 +424,14 @@
          onclick="trackEvent('contact_click', { method: 'email_footer' })">Email</a>
       
     </nav>
+  </div>
+  <div class="evo-family" role="navigation" aria-label="EVO sites">
+    <span class="evo-family-label">EVO family</span>
+    <a href="https://evovhil.com/">EVO vHIL</a>
+    <a href="https://bms.evovhil.com/">BMS</a>
+    <a href="https://nxfs.evovhil.com/">NXFS</a>
+    <a href="https://vishal.evovhil.com/" aria-current="page">Vishal Bagade</a>
+    <span class="evo-family-copy">&copy; 2026 Vishal Bagade</span>
   </div>
 </footer>
 
